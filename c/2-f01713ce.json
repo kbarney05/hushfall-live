@@ -1,7 +1,7 @@
 {
- "n": 1,
+ "n": 2,
  "made": "2027-01-01",
- "word": "Word has come up the road: it's First Light, and there are lamps on the water at Tallowmere.",
+ "word": "Paper lamps have gone up along the street in Tallowmere, and somebody has left a bun on the well.",
  "events": [
   {
    "id": "first_light",
@@ -10,6 +10,21 @@
    "to": "2027-01-14",
    "line": "In Tallowmere now: First Light. Lamps on the water until {to}.",
    "greet": "It's the night the year is counted. Somebody has put lamps on the water.",
+   "views": [
+    [
+     -62,
+     5.0,
+     497,
+     -53,
+     6.4,
+     505,
+     -128,
+     4.2,
+     438,
+     50,
+     19.7
+    ]
+   ],
    "kit": [
     {
      "k": "lamps",
@@ -88,6 +103,78 @@
       -119.4,
       455.6,
       80
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -183.5,
+      438.6,
+      190
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -170.5,
+      436.2,
+      185
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -166.0,
+      443.8,
+      10
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -155.2,
+      447.0,
+      215
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -156.8,
+      461.5,
+      40
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -145.6,
+      459.6,
+      220
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -143.0,
+      478.0,
+      45
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -124.5,
+      482.0,
+      225
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -104.5,
+      501.5,
+      225
      ]
     }
    ]
@@ -218,6 +305,23 @@
   }
  },
  "things": [
+  {
+   "id": "fl_bun",
+   "at": [
+    -185.65,
+    446.27
+   ],
+   "up": 0.95,
+   "when": "live:first_light",
+   "verb": "Take the bun",
+   "label": "On the edge of the well",
+   "size": 1.5,
+   "mote": false,
+   "prop": "bread",
+   "sound": "pickup",
+   "do": "give bun 1",
+   "say": "There is a note under it. \"One over. Eat it facing the water.\""
+  },
   {
    "id": "fl_1",
    "at": [
