@@ -1,0 +1,663 @@
+{
+ "n": 1,
+ "made": "2027-01-01",
+ "word": "Word has come up the road: it's First Light, and there are lamps on the water at Tallowmere.",
+ "events": [
+  {
+   "id": "first_light",
+   "n": "First Light",
+   "from": "2027-01-01",
+   "to": "2027-01-14",
+   "line": "In Tallowmere now: First Light. Lamps on the water until {to}.",
+   "greet": "It's the night the year is counted. Somebody has put lamps on the water.",
+   "kit": [
+    {
+     "k": "lamps",
+     "at": [
+      -86,
+      452
+     ],
+     "r": 30,
+     "n": 56
+    },
+    {
+     "k": "lamps",
+     "at": [
+      -44,
+      496
+     ],
+     "r": 20,
+     "n": 14
+    },
+    {
+     "k": "prop",
+     "p": "cart",
+     "at": [
+      -136.5,
+      446.5,
+      200
+     ]
+    },
+    {
+     "k": "prop",
+     "p": "crate",
+     "at": [
+      -133.6,
+      444.6,
+      25
+     ],
+     "s": 0.8
+    },
+    {
+     "k": "prop",
+     "p": "candles",
+     "at": [
+      -133.6,
+      444.6,
+      10
+     ],
+     "y": 0.47
+    },
+    {
+     "k": "pole",
+     "at": [
+      -131.6,
+      440.2,
+      60
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -135.6,
+      448.6,
+      95
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -125.6,
+      446.4,
+      120
+     ]
+    },
+    {
+     "k": "pole",
+     "at": [
+      -119.4,
+      455.6,
+      80
+     ]
+    }
+   ]
+  }
+ ],
+ "items": {
+  "lamp_unlit": {
+   "n": "Odile's Lamp",
+   "k": "quest",
+   "mesh": "paper_lamp_out",
+   "w": 0,
+   "v": 0,
+   "d": "Paper and willow, folded round a name. It won't light off a match."
+  },
+  "lamp_paper": {
+   "n": "The Lamp That Stays Lit",
+   "k": "trinket",
+   "mesh": "paper_lamp",
+   "w": 0.2,
+   "v": 160,
+   "buff": {
+    "glow": 1.25,
+    "hpregen": 0.3
+   },
+   "d": "Paper, willow, and a mistake Odile has never managed to make twice. Your Glow comes back a quarter faster."
+  },
+  "bun": {
+   "n": "Counting Bun",
+   "k": "food",
+   "mesh": "bread",
+   "use": {
+    "hp": 22,
+    "stam": 40
+   },
+   "w": 0.3,
+   "v": 5,
+   "d": "Eleven currants, one for every beacon. You are supposed to count them out loud."
+  },
+  "bk_count": {
+   "n": "How We Count the Year",
+   "k": "book",
+   "mesh": "book_blue",
+   "w": 1,
+   "v": 9,
+   "d": "",
+   "text": "count"
+  }
+ },
+ "books": {
+  "count": [
+   "How We Count the Year",
+   "The year is counted from the first fire at Vigil, which Hester Vane sang alight, and which went on burning, so that the next year somebody said: that's one.\n\nAt Vigil they count it with bells. On the moor they tell the stones, who already know. Here on the Mere we do it with lamps, because we make them, and because there is so much water to put them on.\n\nOne lamp for each person who isn't home. You say who. You let it go. You are not to watch where it drifts, and everybody does.\n\nIf it goes out by itself, then they know it was for them. If it blows out, then you have lost a candle. We are a practical people.\n\n          Printed at the chandlery, and sold for more than it cost"
+  ]
+ },
+ "names": {
+  "odile": "Odile Reck"
+ },
+ "people": {
+  "odile": [
+   "odile",
+   "f_hunter",
+   {
+    "4b4a34": "7a4428",
+    "3c4632": "33465a"
+   },
+   "-134.8,442.6,105",
+   "interact",
+   "",
+   "-131.5,443.5,95",
+   "live:first_light|first_light=1|first_light=2|first_light=3|first_light=4"
+  ]
+ },
+ "places": {
+  "town_b": {
+   "when": "live:first_light",
+   "eve": "-123.5,448.5,95"
+  },
+  "corin": {
+   "when": "live:first_light",
+   "eve": "-120.5,452.5,80"
+  },
+  "tamsin": {
+   "when": "live:first_light",
+   "eve": "-117.8,456.2,70"
+  }
+ },
+ "shops": {
+  "maddoc": {
+   "when": "live:first_light",
+   "stock": {
+    "bun": 8
+   }
+  },
+  "tamsin": {
+   "when": "live:first_light",
+   "stock": {
+    "bk_count": 1
+   }
+  }
+ },
+ "quests": {
+  "first_light": {
+   "n": "Somebody Else's Lamp",
+   "xp": 150,
+   "marks": 40,
+   "s": {
+    "1": [
+     "Light Odile's first lamp by the jetty",
+     "Odile Reck walks from water to water with a cart of paper lamps. Folk on the road give her names to put in them. Three of hers won't light, not off a match and not off a candle. She thinks they want something older, and she looked at my hand when she said it.",
+     "at:-127.5,437.5"
+    ],
+    "2": [
+     "Light the second below the last cottage",
+     "The first went out from the jetty as if it knew the way. The second is for the road people, where they came in, on the shore below the last cottage.",
+     "at:-73,502"
+    ],
+    "3": [
+     "Light the last on the cold shore, where you woke",
+     "Two gone. The third has to go from the cold shore past the east gate. That is what it says on it. I know that shore.",
+     "at:-26,532"
+    ],
+    "4": [
+     "Tell Odile that they have all gone out",
+     "There was no name in the last one. It said: for whoever comes back first. We'll leave it burning, so that you know which way.",
+     "npc:odile"
+    ]
+   }
+  }
+ },
+ "things": [
+  {
+   "id": "fl_1",
+   "at": [
+    -127.5,
+    437.5
+   ],
+   "when": "first_light=1",
+   "verb": "Light the lamp",
+   "label": "By the jetty",
+   "lamp": true,
+   "sound": "lamp",
+   "do": "take lamp_unlit 1;xp 15;quest first_light 2",
+   "say": "\"Peter Anstey, of Mere. He let the cat in at night so that nobody else had to get up.\""
+  },
+  {
+   "id": "fl_2",
+   "at": [
+    -73,
+    502
+   ],
+   "when": "first_light=2",
+   "verb": "Light the lamp",
+   "label": "Below the last cottage",
+   "lamp": true,
+   "sound": "lamp",
+   "do": "take lamp_unlit 1;xp 15;quest first_light 3",
+   "say": "\"Everybody at Farlight who carried somebody.\" There wasn't room for the names. They have drawn the shoes."
+  },
+  {
+   "id": "fl_3",
+   "at": [
+    -26,
+    532
+   ],
+   "when": "first_light=3",
+   "verb": "Light the lamp",
+   "label": "The cold shore",
+   "lamp": true,
+   "sound": "lamp",
+   "do": "take lamp_unlit 1;xp 30;quest first_light 4",
+   "say": "No name. \"For whoever comes back first. We'll leave it burning, so that you know which way.\""
+  }
+ ],
+ "talk": {
+  "odile": {
+   "start": [
+    [
+     "first_light=4",
+     "back"
+    ],
+    [
+     "first_light=-1",
+     "done"
+    ],
+    [
+     "first_light>=1",
+     "mid"
+    ],
+    [
+     "",
+     "hello"
+    ]
+   ],
+   "nodes": {
+    "hello": [
+     "Mind the cart, it's older than the road. And you're the one with the coal. I saw you from the gate. You want to be careful about that, or else glad about it. One or the other.\n\nOdile Reck. I make lamps that only have to last a night.",
+     [
+      [
+       "What are they for?",
+       "what",
+       "",
+       ""
+      ],
+      [
+       "Where have you come from?",
+       "from",
+       "",
+       ""
+      ],
+      [
+       "Goodnight.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "from": [
+     "Thornwater. It's a forest with a lake in it, or it's the other way about. It's been a while since anybody checked. We moved up into the trees when the fog came. Then we moved higher. Then there wasn't any higher, so I got a cart.",
+     [
+      [
+       "What are the lamps for?",
+       "what",
+       "",
+       ""
+      ],
+      [
+       "I'm sorry.",
+       "sorry",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "sorry": [
+     "Don't be. It's a very good cart.",
+     [
+      [
+       "What are the lamps for?",
+       "what",
+       "",
+       ""
+      ],
+      [
+       "Goodnight.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "what": [
+     "First Light. It's the night the year gets counted, and here they count it on the water. One lamp for everybody who isn't home. You say who, and you let it go, and you go indoors and eat too much.\n\nNobody had done it here for nine winters. I came every year anyway. I sat on that jetty and had a sandwich. And then tonight, they all came down.",
+     [
+      [
+       "Why tonight?",
+       "why",
+       "",
+       ""
+      ],
+      [
+       "Have you set yours?",
+       "ask",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "why": [
+     "I think you walked past their windows with your hand on fire, and it gave them ideas.",
+     [
+      [
+       "Have you set yours?",
+       "ask",
+       "",
+       ""
+      ],
+      [
+       "Goodnight.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "ask": [
+     "I don't do mine. I do other people's. Folk on the road give me a name, and I fold it up inside, and I put it on the next water I come to.\n\nThere's three I can't shift. I've had them since before your hill went dark. They won't light. Not off a match, not off a candle. I think they want something older.",
+     [
+      [
+       "Give them to me.",
+       "go",
+       "",
+       "give lamp_unlit 3;quest first_light 1"
+      ],
+      [
+       "Not tonight.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "go": [
+     "You'll have to say them out loud. That's the only rule.\n\nOne by the jetty, where the boats went from. One below the last cottage, where the road people came in. And the last off the cold shore, past the east gate, because that's what it says on it. There's no hurry. Well. It's one night. There's a bit of a hurry.",
+     [
+      [
+       "I'll see that they go.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "mid": [
+     "Three lamps, three bits of water. If one blows out, that isn't you. If one of them sings, come and get me.",
+     [
+      [
+       "I'll be back.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "back": [
+     "All three? I watched them from here. I haven't sat down all evening.\n\nWhat did the last one say? I never looked. You don't. It isn't yours.",
+     [
+      [
+       "\"For whoever comes back first.\"",
+       "mine",
+       "",
+       ""
+      ],
+      [
+       "It wasn't mine to read, either.",
+       "priv",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "mine": [
+     "(She doesn't say anything for a while. She looks at your hand, and then at the road you came in by.)\n\nWell. I've been carrying your post about for nine years. If I'd known, I'd have walked faster.",
+     [
+      [
+       "You got here in time.",
+       "gift",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "priv": [
+     "Good answer. There's people who'd have told me, and then I'd have had to be polite about it.",
+     [
+      [
+       "Happy First Light, Odile.",
+       "gift",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "gift": [
+     "Here. It's the only one I ever made that won't go out, and I don't know what I did. I've been trying to do it again for thirty years. Hang it off your belt, and don't sit on it.",
+     [
+      [
+       "Thank you, Odile.",
+       "bye",
+       "",
+       "give lamp_paper 1;quest first_light -1"
+      ]
+     ]
+    ],
+    "done": [
+     "Still burning, is it? I told you. I don't know what I did.",
+     [
+      [
+       "Where will you go next?",
+       "next",
+       "",
+       ""
+      ],
+      [
+       "Goodnight.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ],
+    "next": [
+     "Back over the pass, when this lot's gone out. There's eleven waters, or there were. I do them in order. I'm usually late for Sarrow.",
+     [
+      [
+       "Safe road, Odile.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "patch": {
+  "maddoc": {
+   "add": [
+    [
+     "hello",
+     [
+      "It's First Light, isn't it?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ],
+    [
+     "done",
+     [
+      "It's First Light, isn't it?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ]
+   ],
+   "nodes": {
+    "fl": [
+     "It is! I've done the buns. Eleven currants each, one for every beacon, and I count them in myself, because the boy can't be trusted. You eat it facing the water. I don't know why. My mother would hit you with a spoon.",
+     [
+      [
+       "I'll face the water.",
+       "bye",
+       "",
+       ""
+      ],
+      [
+       "I'll have one.",
+       "bye",
+       "",
+       "shop maddoc"
+      ]
+     ]
+    ]
+   }
+  },
+  "corin": {
+   "add": [
+    [
+     "hello",
+     [
+      "Are those your lamps on the water?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ],
+    [
+     "hey",
+     [
+      "Are those your lamps on the water?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ]
+   ],
+   "nodes": {
+    "fl": [
+     "The candles inside are! Not the paper. I've been pouring since harvest. They have to be just short enough to go out by themselves, you see. If it goes out by itself then the person knows it was for them. If it blows out, you've only lost a candle.\n\nI did two hundred. We needed two hundred and six.",
+     [
+      [
+       "It's a good light, Corin.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ]
+   }
+  },
+  "orsolya": {
+   "add": [
+    [
+     "wait",
+     [
+      "Who did you set a lamp for?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ],
+    [
+     "later",
+     [
+      "Who did you set a lamp for?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ],
+    [
+     "after",
+     [
+      "Who did you set a lamp for?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ]
+   ],
+   "nodes": {
+    "fl": [
+     "My husband, every year, and he's only in the churchyard. He would say it was a waste of a candle. That's how I know it's the right one.",
+     [
+      [
+       "Happy First Light, Orsolya.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ]
+   }
+  },
+  "hale": {
+   "add": [
+    [
+     "hello",
+     [
+      "Not setting a lamp, Captain?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ],
+    [
+     "done",
+     [
+      "Not setting a lamp, Captain?",
+      "fl",
+      "live:first_light",
+      ""
+     ]
+    ]
+   ],
+   "nodes": {
+    "fl": [
+     "Eight. I did them before it got dark, so that nobody would have to see me do it.",
+     [
+      [
+       "I didn't see a thing.",
+       "bye",
+       "",
+       ""
+      ]
+     ]
+    ]
+   }
+  }
+ },
+ "jobs": {
+  "bring": [
+   [
+    "emberbloom",
+    3,
+    "Something yellow",
+    "For the table, at First Light. The Reeve says bare wood is for Tuesdays."
+   ]
+  ]
+ }
+}
